@@ -1,0 +1,20 @@
+body { font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; }
+main { max-width: 520px; margin: 2rem auto; padding: 0 1rem; }
+h1 { margin-bottom: 0.25rem; }
+.note { color: #94a3b8; font-size: 0.9rem; margin-top: 0; }
+section { background: #1e293b; border-radius: 8px; padding: 1rem 1.25rem; margin-top: 1.25rem; }
+label { display: block; font-size: 0.9rem; margin-bottom: 0.25rem; }
+.row { display: flex; gap: 0.5rem; margin-bottom: 0.5rem; }
+input { flex: 1; padding: 0.5rem; border-radius: 6px; border: 1px solid #475569; background: #0f172a; color: #e2e8f0; }
+button { padding: 0.5rem 0.9rem; border: 0; border-radius: 6px; background: #3b82f6; color: #fff; cursor: pointer; }
+.meter { height: 8px; background: #334155; border-radius: 4px; overflow: hidden; }
+.bar { height: 100%; background: #ef4444; }
+.s0 { width: 0; }
+.s1 { width: 17%; }
+.s2 { width: 33%; background: #f97316; }
+.s3 { width: 50%; background: #eab308; }
+.s4 { width: 67%; background: #84cc16; }
+.s5 { width: 83%; background: #22c55e; }
+.s6 { width: 100%; background: #16a34a; }
+.label { font-weight: 600; min-height: 1.5rem; }
+ul { margin: 0; padding-left: 1.25rem; color: #cbd5e1; font-size: 0.9rem; }

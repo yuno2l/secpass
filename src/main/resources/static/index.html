@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SecPass</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>SecPass</h1>
+    <p class="note">Passwords are analysed in memory and never stored or logged.</p>
+
+    <section>
+      <h2>Check a password</h2>
+      <label for="pwd">Password</label>
+      <div class="row">
+        <input id="pwd" type="password" autocomplete="off" maxlength="128">
+        <button id="toggle" type="button">Show</button>
+      </div>
+      <div class="meter"><div id="bar" class="bar s0"></div></div>
+      <p id="label" class="label">&nbsp;</p>
+      <ul id="tips"></ul>
+    </section>
+
+    <section>
+      <h2>Generate a password</h2>
+      <label for="len">Length (8 to 128)</label>
+      <div class="row">
+        <input id="len" type="number" min="8" max="128" value="16">
+        <button id="gen" type="button">Generate</button>
+      </div>
+      <div class="row">
+        <input id="out" type="text" readonly aria-label="Generated password">
+        <button id="copy" type="button">Copy</button>
+      </div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
