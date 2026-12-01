@@ -1,0 +1,6 @@
+# Accepted risk, reviewed 2026-12-01.
+# The only fix is Spring Framework 7 (Spring Boot 4); no fix exists in Spring Boot 3.5.
+# Affected features (XsltView, Server-Sent Events with views) are not used by SecPass.
+# The expiry date forces a re-review.
+CVE-2026-47884 exp:2027-03-01
+CVE-2026-47890 exp:2027-03-01
