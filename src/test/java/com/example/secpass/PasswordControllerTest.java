@@ -58,6 +58,19 @@ class PasswordControllerTest {
             .andExpect(header().string("X-Content-Type-Options", "nosniff"))
             .andExpect(header().string("X-Frame-Options", "DENY"))
             .andExpect(header().string("Cache-Control", "no-store"))
-            .andExpect(header().exists("Content-Security-Policy"));
+            .andExpect(header().exists("Content-Security-Policy"))
+            .andExpect(header().string("Cross-Origin-Embedder-Policy", "require-corp"))
+            .andExpect(header().string("Cross-Origin-Opener-Policy", "same-origin"))
+            .andExpect(header().string("Cross-Origin-Resource-Policy", "same-origin"));
+    }
+
+    @Test
+    void cspDefinesDirectivesWithoutFallback() throws Exception {
+        mvc.perform(get("/api/generate"))
+            .andExpect(header().string("Content-Security-Policy",
+                org.hamcrest.Matchers.allOf(
+                    org.hamcrest.Matchers.containsString("frame-ancestors 'none'"),
+                    org.hamcrest.Matchers.containsString("form-action 'self'"),
+                    org.hamcrest.Matchers.containsString("base-uri 'self'"))));
     }
 }
